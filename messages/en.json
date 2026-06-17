@@ -1,0 +1,34 @@
+{
+  "app": {
+    "title": "MyChat RAG",
+    "subtitle": "Chat with your documents"
+  },
+  "sidebar": {
+    "documents": "Documents",
+    "conversations": "Conversations",
+    "upload": "Upload documents",
+    "dropzone": "Drag files here or click to select",
+    "dropzoneActive": "Drop files...",
+    "newConversation": "New conversation",
+    "noDocuments": "No documents",
+    "noConversations": "No conversations",
+    "delete": "Delete",
+    "uploading": "Uploading...",
+    "uploadSuccess": "Document uploaded",
+    "uploadError": "Upload error"
+  },
+  "chat": {
+    "placeholder": "Type a message...",
+    "send": "Send",
+    "thinking": "Thinking...",
+    "noMessages": "Start a conversation",
+    "contextFound": "Context found in {count} chunks"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "confirm": "Confirm"
+  }
+}
