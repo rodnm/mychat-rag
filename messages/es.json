@@ -12,7 +12,11 @@
     "newConversation": "Nueva conversación",
     "noDocuments": "No hay documentos",
     "noConversations": "No hay conversaciones",
+    "searchConversations": "Buscar conversaciones...",
+    "noResults": "Sin resultados",
     "delete": "Eliminar",
+    "confirmDelete": "¿Eliminar esta conversación?",
+    "cancel": "Cancelar",
     "uploading": "Subiendo...",
     "uploadSuccess": "Documento subido",
     "uploadError": "Error al subir"
@@ -22,7 +26,14 @@
     "send": "Enviar",
     "thinking": "Pensando...",
     "noMessages": "Empieza una conversación",
-    "contextFound": "Contexto encontrado en {count} fragmentos"
+    "contextFound": "Contexto encontrado en {count} fragmentos",
+    "export": "Exportar",
+    "exportAs": "Exportar como",
+    "exportJson": "JSON",
+    "exportMarkdown": "Markdown",
+    "exportTxt": "Texto plano",
+    "exportSuccess": "Conversación exportada",
+    "exportError": "Error al exportar"
   },
   "common": {
     "loading": "Cargando...",
